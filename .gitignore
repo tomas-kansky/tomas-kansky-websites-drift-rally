@@ -1,0 +1,16 @@
+# Environment & secrets
+.env
+.env.*
+.dev.vars
+
+# Dependencies & build
+node_modules/
+dist/
+build/
+.vite/
+.wrangler/
+*.tsbuildinfo
+
+# OS & Editor
+.DS_Store
+Thumbs.db
